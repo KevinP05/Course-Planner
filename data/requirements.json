@@ -1,0 +1,166 @@
+{
+ "_note": "Structure follows a Fall 2023 BS CS - Cybersecurity audit. GE areas waived for CS majors (A3, B2, D3, E, extra C) are left out; B4/B5 are met by MATH 150A/338. A list inside 'core' means 'one of'. The general and game development concentrations are still SAMPLE data. AI/ML follows the 2026-27 CSUF roadmap: CPSC 375 + 483, one AI/ML elective, two CS electives.",
+ "total_units": 120,
+ "core": [
+  "CPSC 120A",
+  "CPSC 120L",
+  "CPSC 121A",
+  "CPSC 121L",
+  "CPSC 131",
+  [
+   "CPSC 223P",
+   "CPSC 223J",
+   "CPSC 223C"
+  ],
+  "CPSC 240",
+  "CPSC 253",
+  "CPSC 315",
+  "CPSC 323",
+  "CPSC 332",
+  "CPSC 335",
+  "CPSC 351",
+  "CPSC 362",
+  "CPSC 471",
+  "CPSC 481",
+  "CPSC 490",
+  "CPSC 491"
+ ],
+ "math": [
+  "MATH 150A",
+  "MATH 150B",
+  "MATH 170A",
+  "MATH 170B",
+  "MATH 338"
+ ],
+ "science": [
+  "SCI ELEC 1",
+  "SCI ELEC 2"
+ ],
+ "ge": [
+  "GE A1",
+  "GE A2",
+  "GE B1",
+  "GE B3",
+  "GE C1",
+  "GE C2",
+  "GE C3",
+  "GE D1",
+  "GE D2",
+  "GE F",
+  "GE Z",
+  "GE GOV"
+ ],
+ "concentrations": {
+  "cybersecurity": {
+   "name": "Cybersecurity",
+   "required": [
+    "CPSC 352",
+    "CPSC 454",
+    "CPSC 455",
+    "CPSC 456"
+   ],
+   "electives": {
+    "choose": 1,
+    "options": [
+     "CPSC 458",
+     "CPSC 386",
+     "CPSC 431",
+     "CPSC 462",
+     "CPSC 483",
+     "CPSC 484",
+     "CPSC 486"
+    ]
+   }
+  },
+  "ai_ml": {
+   "name": "Artificial Intelligence and Machine Learning",
+   "required": [
+    "CPSC 375",
+    "CPSC 483"
+   ],
+   "electives": [
+    {
+     "name": "AI/ML concentration elective",
+     "choose": 1,
+     "options": [
+      "CPSC 254",
+      "CPSC 454",
+      "CPSC 474",
+      "CPSC 476",
+      "CPSC 479",
+      "CPSC 488"
+     ]
+    },
+    {
+     "name": "CS electives",
+     "choose": 2,
+     "options": [
+      "CPSC 254",
+      "CPSC 349",
+      "CPSC 352",
+      "CPSC 375",
+      "CPSC 386",
+      "CPSC 431",
+      "CPSC 454",
+      "CPSC 455",
+      "CPSC 456",
+      "CPSC 458",
+      "CPSC 462",
+      "CPSC 463",
+      "CPSC 464",
+      "CPSC 474",
+      "CPSC 476",
+      "CPSC 479",
+      "CPSC 483",
+      "CPSC 484",
+      "CPSC 486"
+     ]
+    }
+   ]
+  },
+  "general": {
+   "name": "Computer Science (no concentration) - SAMPLE",
+   "required": [],
+   "electives": {
+    "choose": 5,
+    "options": [
+     "CPSC 254",
+     "CPSC 349",
+     "CPSC 352",
+     "CPSC 375",
+     "CPSC 386",
+     "CPSC 431",
+     "CPSC 454",
+     "CPSC 455",
+     "CPSC 456",
+     "CPSC 458",
+     "CPSC 462",
+     "CPSC 463",
+     "CPSC 464",
+     "CPSC 474",
+     "CPSC 476",
+     "CPSC 479",
+     "CPSC 483",
+     "CPSC 484",
+     "CPSC 486"
+    ]
+   }
+  },
+  "game_development": {
+   "name": "Game Development - SAMPLE",
+   "required": [
+    "CPSC 386",
+    "CPSC 486",
+    "CPSC 489"
+   ],
+   "electives": {
+    "choose": 2,
+    "options": [
+     "CPSC 484",
+     "CPSC 483",
+     "CPSC 431"
+    ]
+   }
+  }
+ }
+}

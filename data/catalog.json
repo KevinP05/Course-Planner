@@ -1,0 +1,856 @@
+{
+ "_note": "Course codes and requirement structure follow a Fall 2023 BS CS (Cybersecurity) Titan Degree Audit. Prerequisites, term offerings and difficulty are still APPROXIMATIONS: verify against the CSUF catalog. GE/science entries are placeholder slots (any approved course in that area). AI/ML concentration courses come from the CSUF CS department's 2026-27 AI/ML roadmap and core-course sheet; CPSC 488's title and all prerequisites are unverified.",
+ "courses": [
+  {
+   "code": "CPSC 120A",
+   "title": "Introduction to Programming Lecture",
+   "units": 2,
+   "difficulty": 2,
+   "type": "major",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "CPSC 120L",
+   "title": "Introduction to Programming Lab",
+   "units": 1,
+   "difficulty": 1,
+   "type": "major",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "CPSC 121A",
+   "title": "Object-Oriented Programming Lecture",
+   "units": 2,
+   "difficulty": 3,
+   "type": "major",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "CPSC 120A",
+    "CPSC 120L"
+   ]
+  },
+  {
+   "code": "CPSC 121L",
+   "title": "Object-Oriented Programming Lab",
+   "units": 1,
+   "difficulty": 1,
+   "type": "major",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "CPSC 120A",
+    "CPSC 120L"
+   ]
+  },
+  {
+   "code": "CPSC 131",
+   "title": "Data Structures",
+   "units": 3,
+   "difficulty": 4,
+   "type": "major",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "CPSC 121A",
+    "CPSC 121L"
+   ]
+  },
+  {
+   "code": "CPSC 223C",
+   "title": "C Programming",
+   "units": 3,
+   "difficulty": 3,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 121A"
+   ]
+  },
+  {
+   "code": "CPSC 223J",
+   "title": "Java Programming",
+   "units": 3,
+   "difficulty": 2,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 121A"
+   ]
+  },
+  {
+   "code": "CPSC 223P",
+   "title": "Python Programming",
+   "units": 3,
+   "difficulty": 2,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 121A"
+   ]
+  },
+  {
+   "code": "CPSC 240",
+   "title": "Computer Organization and Assembly Language",
+   "units": 3,
+   "difficulty": 4,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 131"
+   ]
+  },
+  {
+   "code": "CPSC 253",
+   "title": "Cybersecurity Foundations and Principles",
+   "units": 3,
+   "difficulty": 3,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 121A"
+   ]
+  },
+  {
+   "code": "CPSC 315",
+   "title": "Professional Ethics in Computing",
+   "units": 3,
+   "difficulty": 2,
+   "type": "major",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "GE A2"
+   ]
+  },
+  {
+   "code": "CPSC 323",
+   "title": "Compilers and Languages",
+   "units": 3,
+   "difficulty": 4,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 131"
+   ]
+  },
+  {
+   "code": "CPSC 332",
+   "title": "File Structures and Database Systems",
+   "units": 3,
+   "difficulty": 3,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 131"
+   ]
+  },
+  {
+   "code": "CPSC 335",
+   "title": "Algorithm Engineering",
+   "units": 3,
+   "difficulty": 5,
+   "type": "major",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "CPSC 131",
+    "MATH 170B"
+   ]
+  },
+  {
+   "code": "CPSC 351",
+   "title": "Operating Systems Concepts",
+   "units": 3,
+   "difficulty": 4,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 240"
+   ]
+  },
+  {
+   "code": "CPSC 362",
+   "title": "Foundations of Software Engineering",
+   "units": 3,
+   "difficulty": 3,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 131"
+   ]
+  },
+  {
+   "code": "CPSC 471",
+   "title": "Computer Communications",
+   "units": 3,
+   "difficulty": 4,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 351"
+   ]
+  },
+  {
+   "code": "CPSC 481",
+   "title": "Artificial Intelligence",
+   "units": 3,
+   "difficulty": 4,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 335",
+    "MATH 338"
+   ]
+  },
+  {
+   "code": "CPSC 490",
+   "title": "Undergraduate Seminar in Software Engineering",
+   "units": 3,
+   "difficulty": 3,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 362"
+   ]
+  },
+  {
+   "code": "CPSC 491",
+   "title": "Senior Capstone Project in Computer Science",
+   "units": 3,
+   "difficulty": 4,
+   "type": "major",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 490"
+   ]
+  },
+  {
+   "code": "MATH 150A",
+   "title": "Calculus I",
+   "units": 4,
+   "difficulty": 4,
+   "type": "math",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "MATH 150B",
+   "title": "Calculus II",
+   "units": 4,
+   "difficulty": 4,
+   "type": "math",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "MATH 150A"
+   ]
+  },
+  {
+   "code": "MATH 170A",
+   "title": "Mathematical Structures I",
+   "units": 3,
+   "difficulty": 3,
+   "type": "math",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "MATH 170B",
+   "title": "Mathematical Structures II",
+   "units": 3,
+   "difficulty": 3,
+   "type": "math",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "MATH 170A"
+   ]
+  },
+  {
+   "code": "MATH 338",
+   "title": "Statistics Applied to Natural Sciences",
+   "units": 4,
+   "difficulty": 3,
+   "type": "math",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "MATH 150B"
+   ]
+  },
+  {
+   "code": "SCI ELEC 1",
+   "title": "Science/Math Elective (e.g. PHYS 225 + 225L, CHEM 120A)",
+   "units": 4,
+   "difficulty": 3,
+   "type": "sci",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "SCI ELEC 2",
+   "title": "Science/Math Elective (e.g. BIOL 152, GEOL 201 + 201L)",
+   "units": 4,
+   "difficulty": 3,
+   "type": "sci",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "CPSC 254",
+   "title": "Applied Artificial Intelligence",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 121A"
+   ]
+  },
+  {
+   "code": "CPSC 349",
+   "title": "Web Front-End Engineering",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 131"
+   ]
+  },
+  {
+   "code": "CPSC 352",
+   "title": "Cryptography",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 253",
+    "MATH 170B"
+   ]
+  },
+  {
+   "code": "CPSC 375",
+   "title": "Introduction to Data Science and Big Data",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "CPSC 131",
+    "MATH 338"
+   ]
+  },
+  {
+   "code": "CPSC 386",
+   "title": "Introduction to Game Design and Production",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 131"
+   ]
+  },
+  {
+   "code": "CPSC 431",
+   "title": "Database and Applications",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 332"
+   ]
+  },
+  {
+   "code": "CPSC 454",
+   "title": "Cloud Computing and Security",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 351"
+   ]
+  },
+  {
+   "code": "CPSC 455",
+   "title": "Web Security",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 131"
+   ]
+  },
+  {
+   "code": "CPSC 456",
+   "title": "Network Security Fundamentals",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 253",
+    "CPSC 351"
+   ]
+  },
+  {
+   "code": "CPSC 458",
+   "title": "Malware Analysis",
+   "units": 3,
+   "difficulty": 5,
+   "type": "elective",
+   "offered": [
+    "F"
+   ],
+   "prereqs": [
+    "CPSC 240",
+    "CPSC 253"
+   ]
+  },
+  {
+   "code": "CPSC 462",
+   "title": "Software Design",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 362"
+   ]
+  },
+  {
+   "code": "CPSC 463",
+   "title": "Software Testing",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 362"
+   ]
+  },
+  {
+   "code": "CPSC 464",
+   "title": "Software Architecture",
+   "units": 3,
+   "difficulty": 3,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 362"
+   ]
+  },
+  {
+   "code": "CPSC 474",
+   "title": "Parallel and Distributed Computing",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 351"
+   ]
+  },
+  {
+   "code": "CPSC 476",
+   "title": "Edge AI: Principles and Practices",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 351"
+   ]
+  },
+  {
+   "code": "CPSC 479",
+   "title": "Introduction to High Performance Computing",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 351"
+   ]
+  },
+  {
+   "code": "CPSC 483",
+   "title": "Introduction to Machine Learning",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": [
+    "CPSC 335",
+    "MATH 338"
+   ]
+  },
+  {
+   "code": "CPSC 484",
+   "title": "Principles of Computer Graphics",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 131",
+    "MATH 170B"
+   ]
+  },
+  {
+   "code": "CPSC 486",
+   "title": "Game Programming",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 386"
+   ]
+  },
+  {
+   "code": "CPSC 488",
+   "title": "AI/ML Elective (check catalog for title)",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 335"
+   ]
+  },
+  {
+   "code": "CPSC 489",
+   "title": "Game Development Project",
+   "units": 3,
+   "difficulty": 4,
+   "type": "elective",
+   "offered": [
+    "S"
+   ],
+   "prereqs": [
+    "CPSC 486"
+   ]
+  },
+  {
+   "code": "GE A1",
+   "title": "GE A1: Oral Communication",
+   "units": 3,
+   "difficulty": 2,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE A2",
+   "title": "GE A2: Written Communication",
+   "units": 3,
+   "difficulty": 2,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE B1",
+   "title": "GE B1: Physical Science",
+   "units": 3,
+   "difficulty": 3,
+   "type": "ge",
+   "offered": [
+    "F",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE B3",
+   "title": "GE B3: Laboratory Experience",
+   "units": 1,
+   "difficulty": 1,
+   "type": "ge",
+   "offered": [
+    "F",
+    "S"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE C1",
+   "title": "GE C1: Introduction to Arts",
+   "units": 3,
+   "difficulty": 1,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE C2",
+   "title": "GE C2: Introduction to Humanities",
+   "units": 3,
+   "difficulty": 2,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE C3",
+   "title": "GE C3: Explorations in Arts/Humanities (upper division)",
+   "units": 3,
+   "difficulty": 2,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": [],
+   "min_units_completed": 60
+  },
+  {
+   "code": "GE D1",
+   "title": "GE D1: Introduction to the Social Sciences",
+   "units": 3,
+   "difficulty": 2,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE D2",
+   "title": "GE D2: American History, Institutions and Values",
+   "units": 3,
+   "difficulty": 2,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE F",
+   "title": "GE F: Ethnic Studies",
+   "units": 3,
+   "difficulty": 2,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE Z",
+   "title": "GE Z: Cultural Diversity (pick a C3/D course that also carries Z)",
+   "units": 0,
+   "difficulty": 0,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  },
+  {
+   "code": "GE GOV",
+   "title": "American Government (graduation requirement)",
+   "units": 3,
+   "difficulty": 2,
+   "type": "ge",
+   "offered": [
+    "F",
+    "W",
+    "S",
+    "Su"
+   ],
+   "prereqs": []
+  }
+ ]
+}

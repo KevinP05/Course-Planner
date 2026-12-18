@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSUF CS Course Planner</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>CSUF CS Course Planner</h1>
+      <p class="sub">Personalized semester-by-semester roadmap · LLM draft → rule validator → simulated annealing</p>
+    </div>
+    <span class="badge {{ 'on' if llm_enabled else 'off' }}">
+      {{ 'LLM: ' + model if llm_enabled else 'LLM off — greedy planner' }}
+    </span>
+  </header>
+
+  <main>
+    <form id="form" class="panel">
+      <div class="import">
+        <h2>1. Import your degree audit</h2>
+        <p class="hint">Titan Online → My Audit → open the audit → print → <b>Save as PDF</b>. The file is read
+          by this app on your computer and never saved.</p>
+        <input type="file" id="auditFile" accept="application/pdf,.pdf">
+        <label class="check"><input id="countIP" type="checkbox" checked> Count in-progress courses as completed</label>
+        <div id="auditStatus" class="hint"></div>
+      </div>
+
+      <h2>2. Your profile</h2>
+      <label>Concentration <select id="concentration"></select></label>
+      <div class="row">
+        <label>Start term
+          <select id="season"><option>Fall</option><option>Spring</option></select>
+        </label>
+        <label>Year <input id="year" type="number" value="2027" min="2024" max="2040"></label>
+      </div>
+      <div class="row">
+        <label>Years to graduate <input id="years" type="number" value="4" min="1" max="7"></label>
+        <label>Work hrs/week <input id="work" type="number" value="0" min="0" max="60"></label>
+      </div>
+      <div class="row">
+        <label>Preferred units <input id="preferred" type="number" value="15" min="3" max="21"></label>
+        <label>Max units <input id="max" type="number" value="16" min="3" max="21"></label>
+      </div>
+      <div class="row">
+        <label title="Units your audit counts that aren't individual courses here (transfer, GE courses, etc.)">Other units earned
+          <input id="other" type="number" value="0" min="0" max="200"></label>
+        <label>Preferred electives <input id="prefs" type="text" placeholder="e.g. CPSC 483"></label>
+      </div>
+      <label class="check"><input id="short" type="checkbox"> Use summer &amp; winter terms</label>
+
+      <h3>Planner settings</h3>
+      <div class="row">
+        <label>Optimizer
+          <select id="optimizer">
+            <option value="sa">Simulated annealing</option>
+            <option value="hc">Hill climbing</option>
+            <option value="none">None</option>
+          </select>
+        </label>
+        <label>Prompt
+          <select id="style"><option value="detailed">Detailed</option><option value="basic">Basic</option></select>
+        </label>
+      </div>
+      <label class="check"><input id="usellm" type="checkbox" {{ 'checked' if llm_enabled else 'disabled' }}> Use LLM</label>
+
+      <h3>Completed courses</h3>
+      <div id="completed"></div>
+      <button type="submit" id="go">Build my roadmap</button>
+    </form>
+
+    <section id="output">
+      <div id="auditSummary"></div>
+      <div id="results">
+        <div class="empty">Import your degree audit (or fill in your profile) and click <b>Build my roadmap</b>.</div>
+      </div>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
